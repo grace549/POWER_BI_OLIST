@@ -94,7 +94,7 @@ Questa funzionalità permette all’utente di approfondire i dati relativi a un 
 2. Navigare tra le pagine principali del report con i relativi pulsanti:  
    - *Order Analysis*  
    - *Rating Analysis*  
-   - *Order Analysis (con relativo drill-through a dt_orderdetail)*  
+   - *Order Analysis (con relativo drill-through a dt_orderdetail cliccando sul mese selezionato dal grafico)*  
 3. Utilizzare i filtri e le interazioni tra grafici per esplorare i dati in modo dinamico.  
 4. Passare il cursore sul grafico per visualizzare tooltip con approfondimenti interattivi.  
 
